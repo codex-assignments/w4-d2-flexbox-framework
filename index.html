@@ -1,0 +1,37 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body class="bg-[lightgreen] text-white">
+    <h1 class="text-3xl font-bold underline text-center m-3">
+      Layout A
+    </h1>
+    <main>
+        <section class="flex flex-col md:flex-row size-full bg-[lightcoral] items-center justify-center">
+            <div class="cursor-pointer min-w-[200px] max-w-[300px] round-lg bg-[lightblue] text-center m-2 rounded-md transition-colors duration-200 hover:bg-sky-700">
+                <p>Item1</p>
+            </div>
+            <div class="cursor-pointer min-w-[200px] max-w-[300px] round-lg bg-[lightblue] text-center m-2 rounded-md transition-colors duration-200 hover:bg-sky-700">
+                <p>Item2</p>
+            </div>
+            <div class="cursor-pointer min-w-[200px] max-w-[300px] round-lg bg-[lightblue] text-center m-2 rounded-md transition-colors duration-200 hover:bg-sky-700">
+                <p>Item3</p>
+            </div>
+            
+        </section>
+        <section>
+            <div class="flex flex-wrap items-center justify-center m-5">
+                <label class="relative inline-flex cursor-pointer items-center gap-3 text-gray-900">
+                    <input type="checkbox" class="peer sr-only" />
+                    <div class="peer h-7 w-12 rounded-full bg-slate-300 ring-offset-1 transition-colors duration-200 peer-checked:bg-indigo-600 peer-focus:ring-2 peer-focus:ring-indigo-500"></div>
+                    <span class="dot absolute top-1 left-1 h-5 w-5 rounded-full bg-white transition-transform duration-200 ease-in-out peer-checked:translate-x-5"></span>
+                    Enable
+                </label>
+            </div>
+        </section>
+    </main>
+  </body>
+</html>
